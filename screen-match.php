@@ -19,3 +19,10 @@ if ($anoLancamento>2022){
 }else{
     echo "Esse filme é antigo\n";
 }
+$genero = match ($nomeFilme) {
+    "Top Gun - Maverick" => "Ação",
+    "Thor: Ragnarock" => "Super-Herói",
+    "Se beber não case" =>"Comédia",
+    default => "Gênero Desconhecido",
+};
+echo $genero;
