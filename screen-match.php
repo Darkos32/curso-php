@@ -6,12 +6,17 @@ $nomeFilme = "Top Gun - Maverick";
 $nomeFilme = "Thor: Ragnarock";
 $nomeFilme = "Se beber não case";
 $anoLancamento = $argv[1] ?? "não conhecido";
-$quantidadeNotas =  $argc - 2;
-$notaFilme  = 0;
-for($i = 1; $i<=$quantidadeNotas;$i++){
-    $notaFilme+=$argv[$i+1];
+
+$notas  = [];
+for($i = 2; $i<count($argv);$i++){
+    $notas[] = (float)$argv[$i];
 }
-$notaFilme/= $quantidadeNotas;
+$somaNotas = 0;
+foreach($notas as $nota){
+    $somaNotas+=$nota;
+}
+var_dump($notas);
+$notaFilme= $somaNotas /count($notas);
 $incluidoNoPLano = true;
 
 echo 'Nome do filme: ' . $nomeFilme . "\n";
