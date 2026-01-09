@@ -6,11 +6,18 @@ $nomeFilme = "Top Gun - Maverick";
 $nomeFilme = "Thor: Ragnarock";
 $nomeFilme = "Se beber não case";
 $anoLancamento = $argv[1] ?? "não conhecido";
-$nota = 8.8;
+$quantidadeNotas =  $argc - 2;
+$notaFilme  = 0;
+for($i = 1; $i<=$quantidadeNotas;$i++){
+    $notaFilme+=$argv[$i+1];
+}
+$notaFilme/= $quantidadeNotas;
 $incluidoNoPLano = true;
 
 echo 'Nome do filme: ' . $nomeFilme . "\n";
 echo "Ano do filme: $anoLancamento\n";
+echo "Nota do filme: $notaFilme\n";
+
 
 if ($anoLancamento>2022){
     echo "Esse Filme é lançamento\n";
