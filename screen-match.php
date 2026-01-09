@@ -7,4 +7,5 @@ $anoLancamento = 2022;
 $nota = 8.8;
 $incluidoNoPLano = true;
 
-echo $nomeFilme;
+echo 'Nome do filme: ' . $nomeFilme . "\n";
+echo "Ano do filme: $anoLancamento";
