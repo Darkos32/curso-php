@@ -1,5 +1,16 @@
 <?php
 
+function exibeMensagemLancamento($ano)
+{
+    if ($ano > 2022) {
+        echo "Esse Filme é lançamento\n";
+    } else if ($ano > 2020 && $ano <= 2022) {
+        echo "Esse Filme ainda é novo\n";
+    } else {
+        echo "Esse filme é antigo\n";
+    }
+}
+
 echo "Bem-Vindo(a) ao Screen Match\n";
 
 $nomeFilme = "Top Gun - Maverick";
@@ -23,14 +34,8 @@ echo 'Nome do filme: ' . $nomeFilme . "\n";
 echo "Ano do filme: $anoLancamento\n";
 echo "Nota do filme: $notaFilme\n";
 
+exibeMensagemLancamento($anoLancamento);
 
-if ($anoLancamento>2022){
-    echo "Esse Filme é lançamento\n";
-}else if($anoLancamento>2020 && $anoLancamento<=2022){
-    echo "Esse Filme ainda é novo\n";
-}else{
-    echo "Esse filme é antigo\n";
-}
 $genero = match ($nomeFilme) {
     "Top Gun - Maverick" => "Ação",
     "Thor: Ragnarock" => "Super-Herói",
