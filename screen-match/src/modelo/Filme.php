@@ -1,16 +1,16 @@
 <?php
 
 class Filme{
-    public string $nome;
-    public int $anoLancamento;
-    public  array $notas = [];
-    public string $genero;
+    private string $nome;
+    private int $anoLancamento;
+    private  array $notas = [];
+    private string $genero;
     
-    function avalia(float $nota):void{
+    public function avalia(float $nota):void{
         $this->notas[] =$nota;
         
     }
-    function media():float{
+    public function media():float{
         return array_sum($this->notas) / count($this->notas);
     }
 }
