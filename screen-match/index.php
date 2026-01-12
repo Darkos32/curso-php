@@ -1,6 +1,7 @@
 <?php
 
 require __DIR__ . "/src/funcoes.php";
+require __DIR__ . "/src/modelo/Filme.php";
 echo "Bem-Vindo(a) ao Screen Match\n";
 
 $nomeFilme = "Top Gun - Maverick";
@@ -27,11 +28,10 @@ $genero = match ($nomeFilme) {
 };
 
 $filme = criaFilme(nome: $nomeFilme, ano: $anoLancamento, nota: $notaFilme, genero: $genero);
-echo 'Nome do filme: ' . $filme["nome"] . "\n";
-echo "Ano do filme: $filme[ano]\n";
-echo "Nota do filme: $filme[nota]\n";
+echo 'Nome do filme: ' . $filme->nome . "\n";
+echo "Ano do filme: $filme->anoLancamento\n";
+echo "Nota do filme: $filme->nota\n";
+echo "Gênero do filme: $filme->genero\n";
 echo "Incluido no plano? $incluidoNoPlano\n";
+
 exibeMensagemLancamento($anoLancamento);
-
-
-echo $genero;
