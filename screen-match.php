@@ -1,6 +1,6 @@
 <?php
 
-function exibeMensagemLancamento($ano)
+function exibeMensagemLancamento(int $ano):void
 {
     if ($ano > 2022) {
         echo "Esse Filme é lançamento\n";
@@ -11,7 +11,7 @@ function exibeMensagemLancamento($ano)
     }
 }
 
-function incluidoNoPlano ($planoPrime,$anoLancamento){
+function incluidoNoPlano (bool $planoPrime, int $anoLancamento): bool{
     return $planoPrime || $anoLancamento<2020 ;
 }
 echo "Bem-Vindo(a) ao Screen Match\n";
