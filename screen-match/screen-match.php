@@ -19,17 +19,19 @@ foreach($notas as $nota){
 var_dump($notas);
 $notaFilme= $somaNotas /count($notas);
 $incluidoNoPlano = incluidoNoPlano($planoPrime,$anoLancamento);
-
-echo 'Nome do filme: ' . $nomeFilme . "\n";
-echo "Ano do filme: $anoLancamento\n";
-echo "Nota do filme: $notaFilme\n";
-echo "Incluido no plano? $incluidoNoPlano\n";
-exibeMensagemLancamento($anoLancamento);
-
 $genero = match ($nomeFilme) {
     "Top Gun - Maverick" => "Ação",
     "Thor: Ragnarock" => "Super-Herói",
     "Se beber não case" =>"Comédia",
     default => "Gênero Desconhecido",
 };
+
+$filme = criaFilme(nome: $nomeFilme, ano: $anoLancamento, nota: $notaFilme, genero: $genero);
+echo 'Nome do filme: ' . $filme["nome"] . "\n";
+echo "Ano do filme: $filme[ano]\n";
+echo "Nota do filme: $filme[nota]\n";
+echo "Incluido no plano? $incluidoNoPlano\n";
+exibeMensagemLancamento($anoLancamento);
+
+
 echo $genero;
