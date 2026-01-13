@@ -1,4 +1,5 @@
 <?php
+namespace src\calculos;
 use src\modelo\Titulo;
 class CalculadoraMaratona{
     private int $duracaoMaratona;
