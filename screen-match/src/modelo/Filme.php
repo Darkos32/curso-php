@@ -5,9 +5,9 @@ class Filme
     private array $notas;
 
     public function __construct(
-        private string $nome,
-        private int $anoLancamento,
-        private string $genero,
+        public readonly string $nome,
+        public readonly int $anoLancamento,
+        public readonly string $genero,
     ) {
         $this->notas = [];
     }
