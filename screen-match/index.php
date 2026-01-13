@@ -1,16 +1,13 @@
 <?php
-require __DIR__ . "/src/modelo/traits/Avaliavel.php";
-require __DIR__ . "/src/modelo/Avaliavel.php";
-require __DIR__ . "/src/modelo/Episodio.php";
-require __DIR__ . "/src/modelo/Genero.php";
-require __DIR__ . "/src/modelo/Titulo.php";
-require __DIR__ . "/src/modelo/Serie.php";
-require __DIR__ . "/src/modelo/Filme.php";
-require __DIR__ . "/src/Calculos/ConversorNotaEstrela.php"; 
-require __DIR__ . "/src/Calculos/CalculadoraMaratona.php"; 
+
+require __DIR__ . "/autoload.php";
 
 use src\modelo\{
     Episodio,Filme,Genero,Serie
+};
+
+use src\calculos\{
+    ConversorNotaEstrela,CalculadoraMaratona
 };
 echo "Bem-Vindo(a) ao Screen Match\n";
 
