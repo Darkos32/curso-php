@@ -1,5 +1,6 @@
 <?php
 
+require __DIR__ . "/src/modelo/Episodio.php";
 require __DIR__ . "/src/modelo/Genero.php";
 require __DIR__ . "/src/modelo/Titulo.php";
 require __DIR__ . "/src/modelo/Serie.php";
@@ -18,4 +19,5 @@ $serie = new Serie("Lost", 2007, Genero::Drama, 10, 22, 50);
 $calculadora = new CalculadoraMaratona();
 $calculadora->inclui($filme);
 $calculadora->inclui($serie);
+$ep = new Episodio(nome: "piloto", numero: 1, serie: $serie);
 echo $calculadora->getDuracaoMaratona();
