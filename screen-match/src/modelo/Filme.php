@@ -1,15 +1,16 @@
 <?php
 
-class Filme
+class Filme extends Titulo
 {
-    private array $notas;
 
     public function __construct(
-        public readonly string $nome,
-        public readonly int $anoLancamento,
-        public readonly string $genero,
+        public readonly int $duracaoEmMinutos,
+        string $nome,
+        int $anoLancamento,
+        Genero $genero,
+        
     ) {
-        $this->notas = [];
+        parent::__construct($nome, $anoLancamento, $genero);
     }
     public function avalia(float $nota): void
     {
