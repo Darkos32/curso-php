@@ -11,6 +11,12 @@ trait Avaliavel{
     
     public function media(): float
     {
-        return array_sum($this->notas) / count($this->notas);
+        try{
+            return array_sum($this->notas) / count($this->notas);    
+        }catch(\DivisionByZeroError $e){
+
+            return 0;
+        }
+        
     }
 }
