@@ -21,7 +21,7 @@ class Filme extends Titulo
     {
         return array_sum($this->notas) / count($this->notas);
     }
-
+    #[\Override]
     public function duracaoEmMinutos(): int{
         return $this->duracaoEmMinutos;
     }

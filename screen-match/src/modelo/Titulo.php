@@ -1,6 +1,6 @@
 <?php
 
-class Titulo
+abstract class Titulo
 {
     protected array $notas;
 
@@ -20,7 +20,5 @@ class Titulo
     {
         return array_sum($this->notas) / count($this->notas);
     }
-    public function duracaoEmMinutos(): int{
-        return 0;
-    }
+    abstract  function duracaoEmMinutos(): int;
 }
