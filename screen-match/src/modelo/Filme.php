@@ -21,4 +21,8 @@ class Filme extends Titulo
     {
         return array_sum($this->notas) / count($this->notas);
     }
+
+    public function duracaoEmMinutos(): int{
+        return $this->duracaoEmMinutos;
+    }
 }

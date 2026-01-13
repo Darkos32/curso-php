@@ -20,4 +20,7 @@ class Titulo
     {
         return array_sum($this->notas) / count($this->notas);
     }
+    public function duracaoEmMinutos(): int{
+        return 0;
+    }
 }

@@ -5,4 +5,5 @@ enum Genero{
     case Comedia;
     case Terro;
     case SuperHeroi;
+    case Drama;
 }

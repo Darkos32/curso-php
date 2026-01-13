@@ -4,6 +4,7 @@ require __DIR__ . "/src/modelo/Genero.php";
 require __DIR__ . "/src/modelo/Titulo.php";
 require __DIR__ . "/src/modelo/Serie.php";
 require __DIR__ . "/src/modelo/Filme.php";
+require __DIR__ . "/src/Calculos/CalculadoraMaratona.php";
 echo "Bem-Vindo(a) ao Screen Match\n";
 
 
@@ -13,7 +14,8 @@ $filme = new Filme(nome:"Thor: Ragnarock",anoLancamento:2022,genero:Genero::Supe
 $filme->avalia(8);
 $filme->avalia(9);
 $filme->avalia(8);
-
-var_dump($filme);
-
-echo $filme->media();
+$serie = new Serie("Lost", 2007, Genero::Drama, 10, 22, 50);
+$calculadora = new CalculadoraMaratona();
+$calculadora->inclui($filme);
+$calculadora->inclui($serie);
+echo $calculadora->getDuracaoMaratona();

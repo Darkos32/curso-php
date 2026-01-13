@@ -1,7 +1,12 @@
 <?php
 
-class Serie extends Titulo{
-    public function __construct(string $nome, int $anoLancamento, Genero $genero, public readonly int $numeroTemporadas, public readonly int $episodiosPorTemporada, public readonly int $duracaoEpisodiosMinutos){
+class Serie extends Titulo
+{
+    public function __construct(string $nome, int $anoLancamento, Genero $genero, public readonly int $numeroTemporadas, public readonly int $episodiosPorTemporada, public readonly int $duracaoEpisodiosMinutos)
+    {
         parent::__construct($nome, $anoLancamento, $genero);
+    }
+    public function duracaoEmMinutos(): int{
+        return $this->numeroTemporadas * $this->episodiosPorTemporada * $this->duracaoEpisodiosMinutos;
     }
 }
