@@ -1,4 +1,5 @@
 <?php
+require __DIR__ . "/src/modelo/ComAvaliacao.php";
 require __DIR__ . "/src/modelo/Avaliavel.php";
 require __DIR__ . "/src/modelo/Episodio.php";
 require __DIR__ . "/src/modelo/Genero.php";
