@@ -31,5 +31,3 @@ do{
             break;
     }
 }while(true);
-
-echo "teste"
