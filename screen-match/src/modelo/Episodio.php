@@ -1,7 +1,8 @@
 <?php
 
+use src\modelo\traits\Avaliavel as AvaliavelTrait;
 class Episodio implements Avaliavel{
-    use ComAvalicao;
+    use AvaliavelTrait;
     public function __construct(
         public readonly string $nome,
         public readonly int $numero,
