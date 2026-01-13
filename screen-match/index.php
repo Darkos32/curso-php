@@ -8,6 +8,10 @@ require __DIR__ . "/src/modelo/Serie.php";
 require __DIR__ . "/src/modelo/Filme.php";
 require __DIR__ . "/src/Calculos/ConversorNotaEstrela.php"; 
 require __DIR__ . "/src/Calculos/CalculadoraMaratona.php"; 
+
+use src\modelo\{
+    Episodio,Filme,Genero,Serie
+};
 echo "Bem-Vindo(a) ao Screen Match\n";
 
 

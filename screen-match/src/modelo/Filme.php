@@ -1,5 +1,5 @@
 <?php
-
+namespace src\modelo;
 class Filme extends Titulo
 {
 

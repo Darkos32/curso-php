@@ -1,7 +1,6 @@
 <?php
-
-class Serie extends Titulo
-{
+namespace src\modelo;
+class Serie extends Titulo{
     public function __construct(string $nome, int $anoLancamento, Genero $genero, public readonly int $numeroTemporadas, public readonly int $episodiosPorTemporada, public readonly int $duracaoEpisodiosMinutos)
     {
         parent::__construct($nome, $anoLancamento, $genero);

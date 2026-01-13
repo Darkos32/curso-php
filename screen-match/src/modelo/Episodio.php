@@ -1,5 +1,5 @@
 <?php
-
+namespace src\modelo;
 use src\modelo\traits\Avaliavel as AvaliavelTrait;
 class Episodio implements Avaliavel{
     use AvaliavelTrait;

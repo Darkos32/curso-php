@@ -1,5 +1,6 @@
 <?php
 
+namespace src\modelo;
 use src\modelo\traits\Avaliavel as AvaliavelTrait;
 abstract class Titulo implements Avaliavel
 {

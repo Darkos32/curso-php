@@ -1,5 +1,5 @@
 <?php
-
+namespace src\modelo;
 enum Genero{
     case Acao;
     case Comedia;
